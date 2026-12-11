@@ -1,0 +1,4 @@
+/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/CMakeFiles/matter_wifi_soc_multi_sensor_app_demo_krasamo.dir
+/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/CMakeFiles/postbuild.dir
+/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/CMakeFiles/edit_cache.dir
+/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/CMakeFiles/rebuild_cache.dir

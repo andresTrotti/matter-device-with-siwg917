@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/CMakeFiles/matter_wifi_soc_multi_sensor_app_demo_krasamo-base"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/CMakeFiles/matter_wifi_soc_multi_sensor_app_demo_krasamo-(CONFIG).rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/CMakeFiles/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-complete.rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/matter_wifi_soc_multi_sensor_app_demo_krasamo-prefix/src/matter_wifi_soc_multi_sensor_app_demo_krasamo-stamp/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-build.rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/matter_wifi_soc_multi_sensor_app_demo_krasamo-prefix/src/matter_wifi_soc_multi_sensor_app_demo_krasamo-stamp/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-configure.rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/matter_wifi_soc_multi_sensor_app_demo_krasamo-prefix/src/matter_wifi_soc_multi_sensor_app_demo_krasamo-stamp/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-download.rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/matter_wifi_soc_multi_sensor_app_demo_krasamo-prefix/src/matter_wifi_soc_multi_sensor_app_demo_krasamo-stamp/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-install.rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/matter_wifi_soc_multi_sensor_app_demo_krasamo-prefix/src/matter_wifi_soc_multi_sensor_app_demo_krasamo-stamp/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-mkdir.rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/matter_wifi_soc_multi_sensor_app_demo_krasamo-prefix/src/matter_wifi_soc_multi_sensor_app_demo_krasamo-stamp/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-patch.rule"
+		},
+		{
+			"file" : "/Users/trotti/Documents/Andres/article_matter/siwg917-firmware/matter_wifi_soc_multi_sensor_app_freertos_solution/cmake_gcc/build/matter_wifi_soc_multi_sensor_app_demo_krasamo-prefix/src/matter_wifi_soc_multi_sensor_app_demo_krasamo-stamp/(CONFIG)/matter_wifi_soc_multi_sensor_app_demo_krasamo-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"matter_wifi_soc_multi_sensor_app_demo_krasamo"
+		],
+		"name" : "matter_wifi_soc_multi_sensor_app_demo_krasamo"
+	}
+}
