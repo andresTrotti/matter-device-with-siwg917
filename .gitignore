@@ -1,0 +1,40 @@
+# OS & local assistant/IDE files
+.DS_Store
+Thumbs.db
+.codex/
+.vscode/
+
+# Build outputs & CMake/Ninja artifacts
+**/build/
+**/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+.ninja_log
+build.ninja
+*.o
+*.obj
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.out
+
+# SDK (uncomment if you don't want WiseConnect SDK inside this repo)
+# **/wiseconnect3_sdk_4.1.1/
+
+# Secrets & local environment files
+.env
+*.pem
+*.key
+
+# SDK directories
+**/wiseconnect3_sdk_4.1.1/
+**/simplicity_sdk_2026.6.1/
+**/licity_sdk_2026.6.1/
+
+# SDK directories
+**/wiseconnect3_sdk_4.1.1/
+**/simplicity_sdk_2026.6.1/
+**/licity_sdk_2026.6.1/
